@@ -10,7 +10,7 @@
 | 4 | Cutting delivery radius by `0.5` km saves `9028.5037` minutes, evening peak capacity saves `7017.7456` minutes, and `Fruits & Vegetables` picking saves `2960.5123` minutes. | `outputs/part_c_results.txt` (`fix_rank_1_minutes_saved = 9028.5037`, `fix_rank_2_minutes_saved = 7017.7456`, `fix_rank_3_minutes_saved = 2960.5123`) | `supported` |
 | 5 | `Andheri` has an unexplained mean residual of `+0.9345` minutes (`> 0.5` min threshold), so its local root cause beyond the model features is unknown. | `outputs/part_c_results.txt` (`clusters_flagged_residual_gt_0_5 = Andheri`, `top_residual_cluster_mean = 0.9345`) & `outputs/part_c_residual_by_cluster.csv` | `supported` |
 
-*(Update any row above if your guided run phrased or misquoted a figure so the verdict accurately reflects `supported`, `unsupported`, or `contradicted`.)*
+
 
 ## 2. Defects Identified Across the Two Runs
 1. **Baseline Run Defect — Ungrounded Speculation & Missing Local Bottlenecks (`agent/baseline_run.md`):** Without the grounding pack, the baseline assistant relied on generic quick-commerce assumptions (e.g., citing generic traffic, app UI, or dark-store stockouts) and completely missed the actual dataset bottlenecks (`Andheri | Evening` at `8.2627%`, `Koramangala | Evening` at `30.5785%`, and `Whitefield | Lunch` at `51.4986%`) as well as every regression-sized minute estimate.
